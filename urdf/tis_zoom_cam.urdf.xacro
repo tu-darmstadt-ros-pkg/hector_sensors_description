@@ -15,7 +15,7 @@
       </xacro:inertial_cuboid_with_pose>
       <visual>
         <geometry>
-          <mesh filename="package://hector_sensors_description/meshes/tis_zoom_cam/tis_zoom_cam.glb"/>
+          <mesh filename="package://hector_sensors_description/meshes/tis_zoom_cam/tis_zoom_cam.dae"/>
         </geometry>
       </visual>
       <collision>

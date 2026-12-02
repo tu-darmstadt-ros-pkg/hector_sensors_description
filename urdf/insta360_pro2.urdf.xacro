@@ -15,7 +15,7 @@
       <!-- Sphere body -->
       <visual>
         <geometry>
-          <mesh filename="package://hector_sensors_description/meshes/insta360_pro2/insta_pro2.glb"/>
+          <mesh filename="package://hector_sensors_description/meshes/insta360_pro2/insta_pro2.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -67,7 +67,7 @@
       <!-- Sphere body -->
       <visual>
         <geometry>
-          <mesh filename="package://hector_sensors_description/meshes/insta360_pro2/insta_pro2.glb"/>
+          <mesh filename="package://hector_sensors_description/meshes/insta360_pro2/insta_pro2.dae"/>
         </geometry>
       </visual>
       <collision>
