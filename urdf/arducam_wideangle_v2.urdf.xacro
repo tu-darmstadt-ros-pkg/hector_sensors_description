@@ -11,7 +11,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://hector_sensors_description/meshes/arducam_wideangle_v2/arducam_wideangle_v2.glb"/>
+          <mesh filename="package://hector_sensors_description/meshes/arducam_wideangle_v2/arducam_wideangle_v2.dae"/>
         </geometry>
       </visual>
       <collision>
